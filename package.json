@@ -1,7 +1,7 @@
 {
   "name": "gibeom-portfolio",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,7 +10,9 @@
   },
   "dependencies": {
     "@solidjs/web": "^2.0.6",
-    "solid-js": "^2.0.6"
+    "lucide-solid": "^0.468.0",
+    "solid-js": "^2.0.6",
+    "three": "^0.180.0"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
