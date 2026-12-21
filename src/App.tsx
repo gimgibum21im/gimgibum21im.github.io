@@ -20,7 +20,7 @@ export default function App() {
     <header class="site-header"><nav class="shell nav" aria-label="주요 메뉴">
       <a class="brand" href="#top" onClick={closeMenu}><span class="brand-mark" aria-hidden="true">K</span>GIBEOM.K</a>
       <button class="menu-toggle" type="button" aria-label={menuOpen()?"메뉴 닫기":"메뉴 열기"} aria-expanded={menuOpen()} aria-controls="primary-links" onClick={()=>setMenuOpen(v=>!v)}>{menuOpen()?"×":"☰"}</button>
-      <div id="primary-links" classList={{"nav-links":true,"is-open":menuOpen()}}>
+      <div id="primary-links" class={["nav-links", { "is-open": menuOpen() }]}>
         <a href="#about" onClick={closeMenu}>소개</a><a href="#skills" onClick={closeMenu}>기술</a><a href="#projects" onClick={closeMenu}>프로젝트</a><a href="#contact" onClick={closeMenu}>연락</a>
       </div>
     </nav></header>
