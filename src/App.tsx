@@ -152,7 +152,7 @@ export default function App() {
         <a class="brand" href="#top" onClick={closeMenu}><span class="brand-symbol">G<span>.</span></span><span>GIBEOM<span class="brand-muted"> / PORTFOLIO</span></span></a>
         <button class="menu-toggle" type="button" aria-label={menuOpen() ? "메뉴 닫기" : "메뉴 열기"} aria-expanded={menuOpen()} onClick={() => setMenuOpen(v => !v)}>{menuOpen() ? <X size={21}/> : <Menu size={21}/>}</button>
         <div class={["nav-links", { "is-open": menuOpen() }]}>
-          <For each={navItems}>{item => <a classList={{ active: active() === item[0] }} href={`#${item[0]}`} onClick={closeMenu}>{item[1]}</a>}</For>
+          <For each={navItems}>{item => <a class={active() === item[0] ? "active" : ""} href={`#${item[0]}`} onClick={closeMenu}>{item[1]}</a>}</For>
           <a class="nav-contact" href="#contact" onClick={closeMenu}>Let's talk <ArrowUpRight size={15}/></a>
         </div>
       </nav>
